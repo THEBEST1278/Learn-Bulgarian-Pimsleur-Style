@@ -861,3 +861,30 @@ return {
   "ѝ": L("to her", ["her"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "и́зход": { en: "exit", match: ["exit"] },
+  "тоале́тна": { en: "a toilet", match: ["toilet"] },
+  "извиня́вай": { en: "sorry (to a friend)", match: ["sorry"] },
+  "закъсня́вам": { en: "I'm late", match: ["i'm late"] },
+  "кафене́то": { en: "the café", match: ["the café"] },
+  "ско́ро": { en: "soon (до ско́ро: see you soon)", match: ["soon"] },
+  "иди́": { en: "go!", match: ["go"] },
+  "тря́бват": { en: "are needed (тря́бват ни: we need)", match: [] },
+  "яйца́": { en: "eggs", match: ["eggs"] },
+  "купу́вай": { en: "buy (не купу́вай: don't buy)", match: ["buy"] },
+  "скъ́па": { en: "expensive", match: ["expensive"] },
+  "храна́та": { en: "the food", match: ["the food"] },
+  "е́втина": { en: "cheap", match: ["cheap"] },
+  "ми́ло": { en: "dear, sweet", match: ["dear"] },
+  "пий": { en: "drink!", match: ["drink"] },
+  "ходи́": { en: "go (не ходи́: don't go)", match: ["go"] },
+  "оти́де": { en: "(he, she) went", match: ["went"] },
+  "ка́за": { en: "(he, she) said", match: ["said"] },
+  "портфе́йлът": { en: "the wallet", match: ["wallet"] },
+  "притесне́на": { en: "worried (a woman)", match: ["worried"] },
+  "мъж": { en: "a man", match: ["a man"] },
+  "ва́шият": { en: "your (politely)", match: ["your"] },
+  "портфе́йл": { en: "a wallet", match: ["wallet"] },
+});

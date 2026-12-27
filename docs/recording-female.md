@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 825 recorded so far.
+For a woman: these are the forms a woman says. 0 of 858 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1015,3 +1015,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fcea1ee6ac` | я́бълка | yábălka | example for Я я: an apple |  |
 | `7e9649fb2c` | ер ма́лък | er málăk | name of Ь ь (letter) |  |
 | `9ba969b264` | шофьо́р | shofyór | example for Ь ь: a driver |  |
+
+## Short texts
+
+| File name | Bulgarian | Guide | Meaning | Recorded |
+|---|---|---|---|---|
+| `4fb8be7569` | отво́рено | otvóreno | Signs in town: Open |  |
+| `0048b550e2` | днес е затво́рено | dnes e zatvóreno | Signs in town: Closed today |  |
+| `73ef17e8b3` | и́зход | ízhod | Signs in town: Exit |  |
+| `311a0a249b` | тоале́тна | toalétna | Signs in town: Toilet |  |
+| `4a612de1fd` | апте́ка | aptéka | Signs in town: Pharmacy |  |
+| `9f4ae2df31` | здраве́й! ка́звам се Мари́я. | zdravéy! kázvam se Maríya. | Maria introduces herself: Hello! My name is Maria. |  |
+| `1e5d5ec2f1` | живе́я в Со́фия. | zhivéya v Sófiya. | Maria introduces herself: I live in Sofia. |  |
+| `c12a85f0d3` | на три́йсет годи́ни съм и съм учи́телка. | na tríyset godíni săm i săm uchítelka. | Maria introduces herself: I'm thirty, and I'm a teacher. |  |
+| `fcad5fa879` | омъ́жена съм и и́мам две деца́. | omắzhena săm i ímam dve detsá. | Maria introduces herself: I'm married and I have two children. |  |
+| `dd549fccc8` | оби́чам му́зика. | obícham múzika. | Maria introduces herself: I like music. |  |
+| `42ea2262d8` | мо́ля те, иди́ на паза́ра. | mólya te, idí na pazára. | A shopping list: Please go to the market. |  |
+| `caa87cabf5` | тря́бват ни хляб, мля́ко и яйца́. | tryábvat ni hlyab, mlyáko i yaytsá. | A shopping list: We need bread, milk and eggs. |  |
+| `ba098e2582` | и кило́ дома́ти. | i kiló domáti. | A shopping list: And a kilo of tomatoes. |  |
+| `cdd16e36c4` | не купу́вай ри́ба: мно́го е скъ́па. | ne kupúvay ríba: mnógo e skắpa. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `ad944c3776` | благодаря́! ще се ви́дим вечерта́. | blagodaryá! shte se vídim vechertá. | A shopping list: Thank you! See you this evening. |  |
+| `c9a6918308` | здраве́й! сега́ съм във Ва́рна. | zdravéy! segá săm văv Várna. | A message from Varna: Hi! I'm in Varna now. |  |
+| `ca81435582` | за пъ́рви път съм тук и е мно́го краси́во. | za pắrvi păt săm tuk i e mnógo krasívo. | A message from Varna: This is my first time here, and it's very beautiful. |  |
+| `56bab6a9c7` | вче́ра хо́дих в музе́я. | vchéra hódih v muzéya. | A message from Varna: Yesterday I went to the museum. |  |
+| `ead14519a9` | храна́та е мно́го вку́сна и е е́втина. | hranáta e mnógo vkúsna i e évtina. | A message from Varna: The food is very good, and it's cheap. |  |
+| `e9343f56e7` | у́тре ще вали́, затова́ оста́вам в хоте́ла. | útre shte valí, zatová ostávam v hotéla. | A message from Varna: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `f5d843c203` | ли́псваш ми! | lípsvash mi! | A message from Varna: I miss you! |  |
+| `4f665acbe3` | здраве́й, ми́ло! как си днес? | zdravéy, mílo! kak si dnes? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `23ca0b5b07` | ма́ма ка́зва, че и́маш температу́ра. | máma kázva, che ímash temperatúra. | A message from Grandma: Your mum says you have a fever. |  |
+| `a9882898bb` | пий чай и спи мно́го. | piy chay i spi mnógo. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `a082dffd3d` | у́тре не ходи́ на ра́бота. | útre ne hodí na rábota. | A message from Grandma: Don't go to work tomorrow. |  |
+| `b3953dcb09` | мо́ля се за теб. | mólya se za teb. | A message from Grandma: I'm praying for you. |  |
+| `962ed25146` | бъ́рзо оздравя́ване! Бог да те благослови́! | bắrzo ozdravyávane! Bog da te blagosloví! | A message from Grandma: Get well soon. God bless you! |  |
+| `14c3b54a85` | еди́н ден Еле́на оти́де на паза́ра. | edín den Eléna otíde na pazára. | The lost wallet: One day Elena went to the market. |  |
+| `fa0cb7fa7b` | изведнъ́ж тя ка́за: "къде́ е портфе́йлът ми?" | izvednắzh tya káza: "kădé e portféylăt mi?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `842a12654a` | тя бе́ше мно́го притесне́на. | tya béshe mnógo pritesnéna. | The lost wallet: She was very worried. |  |
+| `fd3980e9e6` | еди́н мъж ка́за: "това́ ва́шият портфе́йл ли е?" | edín măzh káza: "tová váshiyat portféyl li e?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `83aac0c69d` | "да! благодаря́!" ка́за Еле́на. | "da! blagodaryá!" káza Eléna. | The lost wallet: “Yes! Thank you!” said Elena. |  |
+| `ebde1ee6e1` | накра́я тя бе́ше щастли́ва. "сла́ва Бо́гу!" | nakráya tya béshe shtastlíva. "sláva Bógu!" | The lost wallet: In the end she was happy. “Thank God!” |  |

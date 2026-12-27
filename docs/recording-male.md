@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 825 recorded so far.
+For a man: these are the forms a man says. 0 of 841 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1015,3 +1015,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fcea1ee6ac` | я́бълка | yábălka | example for Я я: an apple |  |
 | `7e9649fb2c` | ер ма́лък | er málăk | name of Ь ь (letter) |  |
 | `9ba969b264` | шофьо́р | shofyór | example for Ь ь: a driver |  |
+
+## Short texts
+
+| File name | Bulgarian | Guide | Meaning | Recorded |
+|---|---|---|---|---|
+| `4fb8be7569` | отво́рено | otvóreno | Signs in town: Open |  |
+| `0048b550e2` | днес е затво́рено | dnes e zatvóreno | Signs in town: Closed today |  |
+| `73ef17e8b3` | и́зход | ízhod | Signs in town: Exit |  |
+| `311a0a249b` | тоале́тна | toalétna | Signs in town: Toilet |  |
+| `4a612de1fd` | апте́ка | aptéka | Signs in town: Pharmacy |  |
+| `7da6d65469` | здраве́й! извиня́вай, закъсня́вам. | zdravéy! izvinyávay, zakăsnyávam. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `df1a129bfa` | вали́ мно́го. | valí mnógo. | A friend who's late: It's raining a lot. |  |
+| `176d0abab4` | в автобу́са съм. | v avtobúsa săm. | A friend who's late: I'm on the bus. |  |
+| `21af72d59c` | след де́сет мину́ти съм в кафене́то. | sled déset minúti săm v kafenéto. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `a844d971c1` | мно́го съм гла́ден! до ско́ро! | mnógo săm gláden! do skóro! | A friend who's late: I'm very hungry! See you soon! |  |
+| `14c3b54a85` | еди́н ден Еле́на оти́де на паза́ра. | edín den Eléna otíde na pazára. | The lost wallet: One day Elena went to the market. |  |
+| `fa0cb7fa7b` | изведнъ́ж тя ка́за: "къде́ е портфе́йлът ми?" | izvednắzh tya káza: "kădé e portféylăt mi?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `842a12654a` | тя бе́ше мно́го притесне́на. | tya béshe mnógo pritesnéna. | The lost wallet: She was very worried. |  |
+| `fd3980e9e6` | еди́н мъж ка́за: "това́ ва́шият портфе́йл ли е?" | edín măzh káza: "tová váshiyat portféyl li e?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `83aac0c69d` | "да! благодаря́!" ка́за Еле́на. | "da! blagodaryá!" káza Eléna. | The lost wallet: “Yes! Thank you!” said Elena. |  |
+| `ebde1ee6e1` | накра́я тя бе́ше щастли́ва. "сла́ва Бо́гу!" | nakráya tya béshe shtastlíva. "sláva Bógu!" | The lost wallet: In the end she was happy. “Thank God!” |  |
